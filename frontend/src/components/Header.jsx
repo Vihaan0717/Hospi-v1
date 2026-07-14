@@ -1,0 +1,1 @@
+export default function Header() { return <header className="header"><div><h1>HCP CRM Agent</h1><p>AI-assisted CRM workflow for field teams</p></div></header>; }
