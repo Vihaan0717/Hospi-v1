@@ -5,7 +5,7 @@ from app.models import HCP, Interaction, FollowUpTask
 from app.config import settings
 
 def _get_llm():
-    return ChatGroq(model="gemma2-9b-it", temperature=0.0, api_key=settings.GROQ_API_KEY)
+    return ChatGroq(model="llama-3.3-70b-versatile", temperature=0.0, api_key=settings.GROQ_API_KEY)
 
 @tool
 def create_hcp(first_name: str, last_name: str, specialty: str = None, hospital: str = None, address: str = None, pincode: str = None, email: str = None, phone: str = None) -> str:

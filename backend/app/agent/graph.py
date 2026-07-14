@@ -14,7 +14,7 @@ Important compliance rules:
 """
 
 def build_agent():
-    llm = ChatGroq(model="gemma2-9b-it", temperature=0.2, api_key=settings.GROQ_API_KEY)
+    llm = ChatGroq(model="llama-3.3-70b-versatile", temperature=0.2, api_key=settings.GROQ_API_KEY)
     tools = [create_hcp, get_hcp_profile, log_hcp_interaction, edit_interaction, get_recent_interactions, recommend_next_best_action, create_follow_up_task, draft_hcp_form]
     agent = create_react_agent(model=llm, tools=tools, prompt=SYSTEM_PROMPT)
     return agent
