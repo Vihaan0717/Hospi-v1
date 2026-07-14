@@ -138,4 +138,13 @@ input:focus, textarea:focus, select:focus { outline: none; border-color: #3b82f6
 
 /* Chat flex layout */
 .chat.card.ai-sidebar { display: flex; flex-direction: column; }
-.messages { flex: 1; }
+.messages { flex: 1; overflow-y: auto; }
+
+/* Disabled chip state */
+.quick-chip.chip-disabled { opacity: 0.4; cursor: not-allowed; pointer-events: none; }
+.chip-warning { font-size: 11px; color: #ef4444; margin-top: 6px; font-weight: 500; }
+.loading-indicator { font-size: 11px; color: #f59e0b; font-weight: 600; }
+
+/* Disabled input */
+.chat-input input:disabled { opacity: 0.6; cursor: not-allowed; }
+.log-btn:disabled { opacity: 0.5; cursor: not-allowed; }
