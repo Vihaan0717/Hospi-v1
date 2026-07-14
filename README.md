@@ -11,7 +11,7 @@ A full-stack AI-powered CRM module for life-science field representatives, featu
 | Frontend | React + Vite, Redux Toolkit, Axios |
 | Backend | Python, FastAPI, SQLAlchemy |
 | AI Agent | LangGraph (`create_react_agent`) |
-| LLM | Groq — `gemma2-9b-it` |
+| LLM | Groq — `llama-3.3-70b-versatile` |
 | Database | SQLite (dev) / PostgreSQL (production) |
 | Font | Google Inter |
 
